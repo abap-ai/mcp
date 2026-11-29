@@ -1,6 +1,7 @@
 # ABAP Model Context Protocol Server SDK
 
-[Discord](https://discord.gg/jf2FhnFvSn) - for all ABAP-AI repos.
+# Archived
+With the [discontinuation of the ABAP Cloud Developer Trial](https://community.sap.com/t5/technology-blog-posts-by-sap/discontinuation-of-the-abap-cloud-developer-trial/ba-p/14517552) this project can no longer be maintained by me as this was purely private topic. Feel free to get in touch if you want to take it over.
 
 ## Overview
 
